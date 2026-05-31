@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>SoundWave</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo"> 
+        <img src="icons/logo1.svg" alt="header-logo">
+      </a>
+      <nav class="nav-menu">
+        <a href="#tracks">Треки</a>
+        <a href="#feedback">Контакты</a>
+        <button id="themeToggle" class="theme-toggle">🌓 Тема</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>SoundWave</h1>
+      <p>Слушай эксклюзивные подборки, открывай новых артистов и создавай настроение.</p>
+      <a href="#tracks" class="cta-button">🎧 Слушать сейчас</a>
+    </section>
+    <section id="tracks" class="tracks-section container">
+      <h2 class="section-title"> Популярные треки</h2>
+      <div id="tracksContainer" class="tracks-grid">
+      </div>
+      <div class="show-more-wrap">
+        <button id="showMoreBtn" class="show-more-btn">Показать еще</button>
+      </div>
+    </section>
+    <section id="feedback" class="feedback">
+      <div class="container">
+        <h2 class="section-title" style="text-align:center;">Свяжитесь с нами</h2>
+        <form id="contactForm" class="feedback-form" novalidate>
+          <input type="text" id="name" placeholder="Ваше имя" autocomplete="name">
+          <input type="email" id="email" placeholder="Email" autocomplete="email">
+         
+          <div id="emailError" class="error-msg"></div>
+          <button type="submit" class="submit-btn">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+      <div class="container header-inner">
+      <a href="#" class="logo"> 
+        <img src="icons/logo1.svg" alt="header-logo">
+      </a>
+      <nav class="nav-menu">
+        <a href="#tracks">Треки</a>
+        <a href="#feedback">Контакты</a>
+      
+      </nav>
+       <div class="footer__contacts">
+                <a class="footer__contacts-item" itemprop="email" href="mailto:kino.ru">SoundWave.ru</a>
+                  <a class="footer__contacts-item" itemprop="telephone" href="tel:+78888888888">8-888-888-88-88</a>
+                   </a>
+            </div>
+    </div>
+    <div class="container">
+      <p>© 2026 SoundWave. Все права защищены.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
